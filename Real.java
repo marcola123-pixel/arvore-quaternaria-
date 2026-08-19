@@ -2,7 +2,7 @@ package lpoo.math;
 
 /**
  *
- * @author Paulo Pagliosa
+ * @author Marcos Cairo
  */
 public class Real
   implements Comparable<Real>
