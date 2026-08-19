@@ -6,7 +6,7 @@ import lpoo.geom.*;
 
 /**
  *
- * @author Marcos Cairo, Jennyfer Sousa
+ * @author Marcos Cairo
  */
 public class QuadtreeViewer extends JFrame
 {
