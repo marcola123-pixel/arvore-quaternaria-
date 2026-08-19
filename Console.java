@@ -5,7 +5,7 @@ import java.util.Date;
 
 /**
  *
- * @author Marcos Cairo, Jennyfer Sousa
+ * @author Marcos Cairo
  */
 public class Console
 {
